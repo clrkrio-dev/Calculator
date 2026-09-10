@@ -1,0 +1,85 @@
+*{
+    color:black;
+}
+
+body{
+    background:#355872;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.Calculator{
+    background:#25343F;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 20px black;
+}
+
+.Title{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Title h1{
+    color: #F7F8F0;
+}
+
+#display{
+    width:100%;
+    height:70px;
+    font-size:24px;
+    margin-bottom:20px;
+    border-radius:20px;
+    text-align:right;
+    padding: auto;
+    border:none;
+}
+
+.Buttons1{
+    display:grid;
+    grid-template-columns:repeat(4,80px);
+    gap:10px;
+}
+
+.Buttons2 {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.Buttons3{
+    margin-left: 270px;
+    margin-top: -110px;
+}
+
+button{
+    height:50px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#355872;
+    opacity:0.8;
+}
+
+.Number{
+    background:#9CD5FF;
+}
+
+.Operator{
+    background:#F7F8F0;
+}
+
+.Equal{
+    background:#ffffff;
+}
+
+.Plus {
+    height: 110px;
+    width: 80px;
+}

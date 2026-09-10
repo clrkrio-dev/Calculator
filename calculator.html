@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="calculator.css" />
+    <title>Calculator</title>
+  </head>
+
+  <body>
+    <div class="Calculator">
+      <div class="Title"><h1>Calculator</h1></div>
+
+      <input type="text" id="display" disabled />
+
+      <div class="Buttons1">
+        <button class="OFF" onclick="turnOff()">OFF</button>
+        <button class="ON" onclick="turnOn()">ON</button>
+        <button class="Operator" onclick="append('%')">%</button>
+        <button class="Operator" onclick="append('/')">/</button>
+
+        <button class="Number" onclick="append('9')">9</button>
+        <button class="Number" onclick="append('8')">8</button>
+        <button class="Number" onclick="append('7')">7</button>
+        <button class="Operator" onclick="append('*')">*</button>
+
+        <button class="Number" onclick="append('6')">6</button>
+        <button class="Number" onclick="append('5')">5</button>
+        <button class="Number" onclick="append('4')">4</button>
+        <button class="Operator" onclick="append('-')">-</button>
+      </div>
+      <div class="Buttons2">
+        <button class="Number" onclick="append('3')">3</button>
+        <button class="Number" onclick="append('2')">2</button>
+        <button class="Number" onclick="append('1')">1</button>
+
+        <button class="Number zero" onclick="append('0')">0</button>
+        <button class="Number" onclick="append('.')">.</button>
+        <button class="Equal" onclick="calculate()">=</button>
+      </div>
+      <div class="Buttons3">
+        <button class="Plus" onclick="append('+')">+</button>
+      </div>
+    </div>
+
+    <script src="calculator.js"></script>
+  </body>
+</html>

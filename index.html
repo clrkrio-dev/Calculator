@@ -3,51 +3,57 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
     <link rel="stylesheet" href="calculator.css" />
     <title>Calculator</title>
   </head>
-
   <body>
-    <div class="Calculator">
-      <div class="Title"><h1>Calculator</h1></div>
+    <main class="app">
+      <div class="calculator" role="application" aria-label="Calculator">
+        <div class="display-wrap">
+          <div class="status" aria-hidden="true">
+            <span class="status-dot" id="status-dot"></span>
+            <span class="status-text" id="status-text">OFF</span>
+          </div>
+          <input
+            type="text"
+            id="display"
+            class="display"
+            value=""
+            placeholder="0"
+            aria-label="Calculator display"
+            disabled
+            readonly
+          />
+        </div>
 
-      <input type="text" id="display" disabled />
+        <div class="buttons" aria-label="Calculator buttons">
+          <button class="btn btn-fn" data-action="off" onclick="turnOff()" aria-label="Turn off">OFF</button>
+          <button class="btn btn-fn" data-action="on" onclick="turnOn()" aria-label="Turn on">ON</button>
+          <button class="btn btn-fn" data-action="percent" onclick="append('%')" aria-label="Percent">%</button>
+          <button class="btn btn-op" data-action="divide" onclick="append('/')" aria-label="Divide">÷</button>
 
-      <div class="Buttons1">
-        <button class="OFF" onclick="turnOff()">OFF</button>
-        <button class="ON" onclick="turnOn()">ON</button>
-        <button class="Operator" onclick="append('%')">%</button>
-        <button class="Operator" onclick="append('/')">/</button>
+          <button class="btn btn-num" onclick="append('7')">7</button>
+          <button class="btn btn-num" onclick="append('8')">8</button>
+          <button class="btn btn-num" onclick="append('9')">9</button>
+          <button class="btn btn-op" data-action="multiply" onclick="append('*')" aria-label="Multiply">×</button>
 
+          <button class="btn btn-num" onclick="append('4')">4</button>
+          <button class="btn btn-num" onclick="append('5')">5</button>
+          <button class="btn btn-num" onclick="append('6')">6</button>
+          <button class="btn btn-op" data-action="subtract" onclick="append('-')" aria-label="Subtract">−</button>
 
+          <button class="btn btn-num" onclick="append('1')">1</button>
+          <button class="btn btn-num" onclick="append('2')">2</button>
+          <button class="btn btn-num" onclick="append('3')">3</button>
+          <button class="btn btn-op" data-action="add" onclick="append('+')" aria-label="Add">+</button>
 
-
-
-
-        
-        <button class="Number" onclick="append('9')">9</button>
-        <button class="Number" onclick="append('8')">8</button>
-        <button class="Number" onclick="append('7')">7</button>
-        <button class="Operator" onclick="append('*')">*</button>
-
-        <button class="Number" onclick="append('6')">6</button>
-        <button class="Number" onclick="append('5')">5</button>
-        <button class="Number" onclick="append('4')">4</button>
-        <button class="Operator" onclick="append('-')">-</button>
+          <button class="btn btn-num btn-zero" onclick="append('0')">0</button>
+          <button class="btn btn-num" onclick="append('.')" aria-label="Decimal point">.</button>
+          <button class="btn btn-op" data-action="equals" onclick="calculate()" aria-label="Equals">=</button>
+        </div>
       </div>
-      <div class="Buttons2">
-        <button class="Number" onclick="append('3')">3</button>
-        <button class="Number" onclick="append('2')">2</button>
-        <button class="Number" onclick="append('1')">1</button>
-
-        <button class="Number zero" onclick="append('0')">0</button>
-        <button class="Number" onclick="append('.')">.</button>
-        <button class="Equal" onclick="calculate()">=</button>
-      </div>
-      <div class="Buttons3">
-        <button class="Plus" onclick="append('+')">+</button>
-      </div>
-    </div>
+    </main>
 
     <script src="calculator.js"></script>
   </body>
